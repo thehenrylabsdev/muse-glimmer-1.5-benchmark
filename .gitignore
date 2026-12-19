@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+web/dist/
+web/dist-ssr/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Android
+android/local.properties
+android/.gradle/
+android/**/build/
+android/captures/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Env & local secrets
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/

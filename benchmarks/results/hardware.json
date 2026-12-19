@@ -1,0 +1,12 @@
+{
+  "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "vram_mb": 97887,
+  "driver_version": "580.82.07",
+  "compute_cap": "12.0",
+  "cuda_version": "13.0",
+  "cpu_count": 48,
+  "ram_gb": 176.9,
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "timestamp_utc": "2026-12-19T08:17:02.061434+00:00",
+  "llama_cpp_commit": "76559a2"
+}

@@ -1,0 +1,1096 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-19T09:21:18.948660+00:00",
+  "data_status": "live",
+  "live_tunnel_url": "https://allocated-hero-preventing-hrs.trycloudflare.com",
+  "model": {
+    "id": "meta-models/Muse-Glimmer-1.5-30B",
+    "display_name": "Muse Glimmer 1.5 30B",
+    "params": "29.6B dense + 1.8B ViT-G/14",
+    "context_length": 1048576,
+    "layers": "52 (39 SWA-2048 + 13 global)",
+    "license": "Apache 2.0"
+  },
+  "hardware": {
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "vram_mb": 97887,
+    "cuda_version": "13.0",
+    "driver_version": "580.82.07",
+    "llama_cpp_commit": "76559a2"
+  },
+  "peaks": {
+    "peak_aggregate_tps": 726.14,
+    "peak_aggregate_label": "llama.cpp INT4-Q4_K \u00b7 512 tok \u00b7 B32",
+    "peak_single_stream_tps": 171.86,
+    "peak_single_stream_label": "llama.cpp Q4_K + DFlash-2 \u00b7 512 tok \u00b7 B1",
+    "lowest_ttft_ms": 103.31,
+    "lowest_ttft_label": "vLLM BF16 \u00b7 512 tok \u00b7 B1",
+    "dsh_pass_rate": 86.7
+  },
+  "runs": [
+    {
+      "engine": "llama.cpp",
+      "quant": "INT4-Q4_K",
+      "color": "#06B6D4",
+      "label": "llama.cpp INT4-Q4_K",
+      "matrix": [
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 183.58,
+          "ttft_p95_ms": 183.58,
+          "per_user_decode_tps_avg": 80.88,
+          "aggregate_system_tps": 75.43,
+          "peak_vram_mb": 21907
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 228.39,
+          "ttft_p95_ms": 234.14,
+          "per_user_decode_tps_avg": 76.57,
+          "aggregate_system_tps": 140.63,
+          "peak_vram_mb": 21907
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 414.02,
+          "ttft_p95_ms": 428.26,
+          "per_user_decode_tps_avg": 71.37,
+          "aggregate_system_tps": 247.33,
+          "peak_vram_mb": 21907
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 8,
+          "status": "ok",
+          "ttft_p50_ms": 735.35,
+          "ttft_p95_ms": 751.49,
+          "per_user_decode_tps_avg": 65.85,
+          "aggregate_system_tps": 419.39,
+          "peak_vram_mb": 21911
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 16,
+          "status": "ok",
+          "ttft_p50_ms": 1388.49,
+          "ttft_p95_ms": 1438.52,
+          "per_user_decode_tps_avg": 53.33,
+          "aggregate_system_tps": 610.21,
+          "peak_vram_mb": 21911
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 32,
+          "status": "ok",
+          "ttft_p50_ms": 2921.74,
+          "ttft_p95_ms": 3132.68,
+          "per_user_decode_tps_avg": 35.54,
+          "aggregate_system_tps": 726.14,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 743.04,
+          "ttft_p95_ms": 743.04,
+          "per_user_decode_tps_avg": 80.14,
+          "aggregate_system_tps": 61.41,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 618.91,
+          "ttft_p95_ms": 637.53,
+          "per_user_decode_tps_avg": 76.42,
+          "aggregate_system_tps": 122.35,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 1145.18,
+          "ttft_p95_ms": 1192.88,
+          "per_user_decode_tps_avg": 69.53,
+          "aggregate_system_tps": 195.51,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 8,
+          "status": "ok",
+          "ttft_p50_ms": 2134.49,
+          "ttft_p95_ms": 2661.99,
+          "per_user_decode_tps_avg": 23.14,
+          "aggregate_system_tps": 145.44,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 16,
+          "status": "ok",
+          "ttft_p50_ms": 2720.44,
+          "ttft_p95_ms": 5491.96,
+          "per_user_decode_tps_avg": 7.98,
+          "aggregate_system_tps": 110.41,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 32,
+          "status": "ok",
+          "ttft_p50_ms": 6392.32,
+          "ttft_p95_ms": 9405.42,
+          "per_user_decode_tps_avg": 23.03,
+          "aggregate_system_tps": 402.47,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 1948.93,
+          "ttft_p95_ms": 1948.93,
+          "per_user_decode_tps_avg": 89.6,
+          "aggregate_system_tps": 11.28,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 2355.57,
+          "ttft_p95_ms": 2367.89,
+          "per_user_decode_tps_avg": 84.78,
+          "aggregate_system_tps": 18.85,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 4028.58,
+          "ttft_p95_ms": 4732.26,
+          "per_user_decode_tps_avg": 46.57,
+          "aggregate_system_tps": 19.82,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 8,
+          "status": "ok",
+          "ttft_p50_ms": 5127.42,
+          "ttft_p95_ms": 8615.85,
+          "per_user_decode_tps_avg": 13.99,
+          "aggregate_system_tps": 21.45,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 16,
+          "status": "ok",
+          "ttft_p50_ms": 6343.51,
+          "ttft_p95_ms": 16404.91,
+          "per_user_decode_tps_avg": 5.72,
+          "aggregate_system_tps": 22.73,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 32,
+          "status": "ok",
+          "ttft_p50_ms": 15034.21,
+          "ttft_p95_ms": 29525.3,
+          "per_user_decode_tps_avg": 8.43,
+          "aggregate_system_tps": 26.64,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 1,
+          "status": "error",
+          "ttft_p50_ms": null,
+          "ttft_p95_ms": null,
+          "per_user_decode_tps_avg": null,
+          "aggregate_system_tps": null,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 2,
+          "status": "error",
+          "ttft_p50_ms": null,
+          "ttft_p95_ms": null,
+          "per_user_decode_tps_avg": null,
+          "aggregate_system_tps": null,
+          "peak_vram_mb": 21913
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 4,
+          "status": "error",
+          "ttft_p50_ms": null,
+          "ttft_p95_ms": null,
+          "per_user_decode_tps_avg": null,
+          "aggregate_system_tps": null,
+          "peak_vram_mb": 21913
+        }
+      ],
+      "reasoning_sweep": [
+        {
+          "effort": "low",
+          "ttft_ms": 941.18,
+          "decode_tps": 80.92,
+          "completion_tokens": 1024,
+          "reasoning_chars": 998
+        },
+        {
+          "effort": "medium",
+          "ttft_ms": 938.2,
+          "decode_tps": 80.93,
+          "completion_tokens": 1024,
+          "reasoning_chars": 4534
+        },
+        {
+          "effort": "high",
+          "ttft_ms": 936.49,
+          "decode_tps": 80.94,
+          "completion_tokens": 1024,
+          "reasoning_chars": 4551
+        },
+        {
+          "effort": "xhigh",
+          "ttft_ms": 939.45,
+          "decode_tps": 80.96,
+          "completion_tokens": 1024,
+          "reasoning_chars": 4476
+        }
+      ]
+    },
+    {
+      "engine": "llama.cpp",
+      "quant": "INT4-Q4_K+DFlash2",
+      "color": "#10B981",
+      "label": "llama.cpp Q4_K + DFlash-2",
+      "matrix": [
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 169.76,
+          "ttft_p95_ms": 169.76,
+          "per_user_decode_tps_avg": 171.86,
+          "aggregate_system_tps": 149.83,
+          "peak_vram_mb": 19921
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 231.63,
+          "ttft_p95_ms": 327.43,
+          "per_user_decode_tps_avg": 119.42,
+          "aggregate_system_tps": 203.73,
+          "peak_vram_mb": 19923
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 446.49,
+          "ttft_p95_ms": 507.96,
+          "per_user_decode_tps_avg": 85.34,
+          "aggregate_system_tps": 256.97,
+          "peak_vram_mb": 19923
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 582.19,
+          "ttft_p95_ms": 582.19,
+          "per_user_decode_tps_avg": 139.65,
+          "aggregate_system_tps": 98.46,
+          "peak_vram_mb": 19925
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 540.86,
+          "ttft_p95_ms": 644.72,
+          "per_user_decode_tps_avg": 103.24,
+          "aggregate_system_tps": 154.32,
+          "peak_vram_mb": 19925
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 899.17,
+          "ttft_p95_ms": 1288.31,
+          "per_user_decode_tps_avg": 64.68,
+          "aggregate_system_tps": 188.4,
+          "peak_vram_mb": 19925
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 1627.33,
+          "ttft_p95_ms": 1627.33,
+          "per_user_decode_tps_avg": 141.94,
+          "aggregate_system_tps": 64.57,
+          "peak_vram_mb": 19925
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 1360.79,
+          "ttft_p95_ms": 1714.43,
+          "per_user_decode_tps_avg": 95.65,
+          "aggregate_system_tps": 109.57,
+          "peak_vram_mb": 19925
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 2098.87,
+          "ttft_p95_ms": 3447.44,
+          "per_user_decode_tps_avg": 49.36,
+          "aggregate_system_tps": 118.07,
+          "peak_vram_mb": 19925
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 6450.44,
+          "ttft_p95_ms": 6450.44,
+          "per_user_decode_tps_avg": 125.16,
+          "aggregate_system_tps": 17.15,
+          "peak_vram_mb": 19925
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 3950.91,
+          "ttft_p95_ms": 6553.01,
+          "per_user_decode_tps_avg": 56.92,
+          "aggregate_system_tps": 31.3,
+          "peak_vram_mb": 19925
+        }
+      ],
+      "reasoning_sweep": [
+        {
+          "effort": "low",
+          "ttft_ms": 238.77,
+          "decode_tps": 207.39,
+          "completion_tokens": 1024,
+          "reasoning_chars": 686
+        },
+        {
+          "effort": "medium",
+          "ttft_ms": 121.86,
+          "decode_tps": 136.28,
+          "completion_tokens": 1024,
+          "reasoning_chars": 3868
+        },
+        {
+          "effort": "high",
+          "ttft_ms": 121.67,
+          "decode_tps": 154.65,
+          "completion_tokens": 1024,
+          "reasoning_chars": 4503
+        },
+        {
+          "effort": "xhigh",
+          "ttft_ms": 117.25,
+          "decode_tps": 132.78,
+          "completion_tokens": 1024,
+          "reasoning_chars": 4607
+        }
+      ]
+    },
+    {
+      "engine": "llama.cpp",
+      "quant": "Q8_0",
+      "color": "#F59E0B",
+      "label": "llama.cpp Q8_0",
+      "matrix": [
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 216.96,
+          "ttft_p95_ms": 216.96,
+          "per_user_decode_tps_avg": 48.78,
+          "aggregate_system_tps": 46.46,
+          "peak_vram_mb": 34547
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 357.33,
+          "ttft_p95_ms": 387.7,
+          "per_user_decode_tps_avg": 46.33,
+          "aggregate_system_tps": 85.1,
+          "peak_vram_mb": 34547
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 463.19,
+          "ttft_p95_ms": 485.94,
+          "per_user_decode_tps_avg": 44.93,
+          "aggregate_system_tps": 162.11,
+          "peak_vram_mb": 34547
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 8,
+          "status": "ok",
+          "ttft_p50_ms": 781.15,
+          "ttft_p95_ms": 805.57,
+          "per_user_decode_tps_avg": 42.5,
+          "aggregate_system_tps": 289.79,
+          "peak_vram_mb": 34551
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 16,
+          "status": "ok",
+          "ttft_p50_ms": 1538.08,
+          "ttft_p95_ms": 1609.05,
+          "per_user_decode_tps_avg": 37.56,
+          "aggregate_system_tps": 456.92,
+          "peak_vram_mb": 34551
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 32,
+          "status": "ok",
+          "ttft_p50_ms": 2584.21,
+          "ttft_p95_ms": 3046.37,
+          "per_user_decode_tps_avg": 27.03,
+          "aggregate_system_tps": 624.75,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 774.62,
+          "ttft_p95_ms": 774.62,
+          "per_user_decode_tps_avg": 48.17,
+          "aggregate_system_tps": 40.5,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 652.09,
+          "ttft_p95_ms": 682.49,
+          "per_user_decode_tps_avg": 46.01,
+          "aggregate_system_tps": 79.4,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 1176.89,
+          "ttft_p95_ms": 1249.25,
+          "per_user_decode_tps_avg": 43.8,
+          "aggregate_system_tps": 136.68,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 8,
+          "status": "ok",
+          "ttft_p50_ms": 2038.45,
+          "ttft_p95_ms": 2666.49,
+          "per_user_decode_tps_avg": 14.65,
+          "aggregate_system_tps": 99.94,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 16,
+          "status": "ok",
+          "ttft_p50_ms": 2980.89,
+          "ttft_p95_ms": 4900.29,
+          "per_user_decode_tps_avg": 29.38,
+          "aggregate_system_tps": 296.19,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 32,
+          "status": "ok",
+          "ttft_p50_ms": 3169.59,
+          "ttft_p95_ms": 9269.43,
+          "per_user_decode_tps_avg": 18.29,
+          "aggregate_system_tps": 375.06,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 1917.29,
+          "ttft_p95_ms": 1917.29,
+          "per_user_decode_tps_avg": 54.0,
+          "aggregate_system_tps": 10.58,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 2300.98,
+          "ttft_p95_ms": 2413.96,
+          "per_user_decode_tps_avg": 45.67,
+          "aggregate_system_tps": 17.3,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 3898.86,
+          "ttft_p95_ms": 4632.08,
+          "per_user_decode_tps_avg": 31.33,
+          "aggregate_system_tps": 19.48,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 8,
+          "status": "ok",
+          "ttft_p50_ms": 4595.19,
+          "ttft_p95_ms": 8184.41,
+          "per_user_decode_tps_avg": 10.42,
+          "aggregate_system_tps": 21.56,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 16,
+          "status": "ok",
+          "ttft_p50_ms": 7560.35,
+          "ttft_p95_ms": 15378.13,
+          "per_user_decode_tps_avg": 9.28,
+          "aggregate_system_tps": 25.0,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 32,
+          "status": "ok",
+          "ttft_p50_ms": 6914.63,
+          "ttft_p95_ms": 28540.98,
+          "per_user_decode_tps_avg": 6.12,
+          "aggregate_system_tps": 26.97,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 1,
+          "status": "error",
+          "ttft_p50_ms": null,
+          "ttft_p95_ms": null,
+          "per_user_decode_tps_avg": null,
+          "aggregate_system_tps": null,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 2,
+          "status": "error",
+          "ttft_p50_ms": null,
+          "ttft_p95_ms": null,
+          "per_user_decode_tps_avg": null,
+          "aggregate_system_tps": null,
+          "peak_vram_mb": 34553
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 4,
+          "status": "error",
+          "ttft_p50_ms": null,
+          "ttft_p95_ms": null,
+          "per_user_decode_tps_avg": null,
+          "aggregate_system_tps": null,
+          "peak_vram_mb": 34553
+        }
+      ],
+      "reasoning_sweep": [
+        {
+          "effort": "low",
+          "ttft_ms": 1008.8,
+          "decode_tps": 48.21,
+          "completion_tokens": 1024,
+          "reasoning_chars": 735
+        },
+        {
+          "effort": "medium",
+          "ttft_ms": 991.01,
+          "decode_tps": 48.22,
+          "completion_tokens": 1024,
+          "reasoning_chars": 4603
+        },
+        {
+          "effort": "high",
+          "ttft_ms": 987.45,
+          "decode_tps": 48.21,
+          "completion_tokens": 1024,
+          "reasoning_chars": 4513
+        },
+        {
+          "effort": "xhigh",
+          "ttft_ms": 987.73,
+          "decode_tps": 48.22,
+          "completion_tokens": 1024,
+          "reasoning_chars": 4504
+        }
+      ]
+    },
+    {
+      "engine": "vLLM",
+      "quant": "BF16",
+      "color": "#F43F5E",
+      "label": "vLLM BF16",
+      "matrix": [
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 103.31,
+          "ttft_p95_ms": 103.31,
+          "per_user_decode_tps_avg": 25.18,
+          "aggregate_system_tps": 24.97,
+          "peak_vram_mb": 83721
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 126.89,
+          "ttft_p95_ms": 145.82,
+          "per_user_decode_tps_avg": 25.34,
+          "aggregate_system_tps": 49.96,
+          "peak_vram_mb": 83721
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 213.16,
+          "ttft_p95_ms": 213.41,
+          "per_user_decode_tps_avg": 25.24,
+          "aggregate_system_tps": 99.07,
+          "peak_vram_mb": 83847
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 8,
+          "status": "ok",
+          "ttft_p50_ms": 361.49,
+          "ttft_p95_ms": 361.91,
+          "per_user_decode_tps_avg": 25.16,
+          "aggregate_system_tps": 193.88,
+          "peak_vram_mb": 84097
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 16,
+          "status": "ok",
+          "ttft_p50_ms": 674.07,
+          "ttft_p95_ms": 674.38,
+          "per_user_decode_tps_avg": 25.15,
+          "aggregate_system_tps": 372.98,
+          "peak_vram_mb": 84711
+        },
+        {
+          "prompt_tokens_target": 512,
+          "batch_size": 32,
+          "status": "ok",
+          "ttft_p50_ms": 188.43,
+          "ttft_p95_ms": 1322.06,
+          "per_user_decode_tps_avg": 22.64,
+          "aggregate_system_tps": 666.96,
+          "peak_vram_mb": 85523
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 260.93,
+          "ttft_p95_ms": 260.93,
+          "per_user_decode_tps_avg": 25.16,
+          "aggregate_system_tps": 24.45,
+          "peak_vram_mb": 85523
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 282.47,
+          "ttft_p95_ms": 301.61,
+          "per_user_decode_tps_avg": 25.31,
+          "aggregate_system_tps": 48.93,
+          "peak_vram_mb": 85523
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 557.21,
+          "ttft_p95_ms": 557.38,
+          "per_user_decode_tps_avg": 24.88,
+          "aggregate_system_tps": 94.55,
+          "peak_vram_mb": 85523
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 8,
+          "status": "ok",
+          "ttft_p50_ms": 1057.75,
+          "ttft_p95_ms": 1058.01,
+          "per_user_decode_tps_avg": 24.7,
+          "aggregate_system_tps": 176.86,
+          "peak_vram_mb": 85523
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 16,
+          "status": "ok",
+          "ttft_p50_ms": 1236.59,
+          "ttft_p95_ms": 2090.44,
+          "per_user_decode_tps_avg": 23.26,
+          "aggregate_system_tps": 313.24,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 2048,
+          "batch_size": 32,
+          "status": "ok",
+          "ttft_p50_ms": 1324.81,
+          "ttft_p95_ms": 3912.57,
+          "per_user_decode_tps_avg": 18.38,
+          "aggregate_system_tps": 495.63,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 1028.49,
+          "ttft_p95_ms": 1028.49,
+          "per_user_decode_tps_avg": 25.12,
+          "aggregate_system_tps": 22.24,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 1040.53,
+          "ttft_p95_ms": 1040.68,
+          "per_user_decode_tps_avg": 25.23,
+          "aggregate_system_tps": 44.6,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 2066.61,
+          "ttft_p95_ms": 2066.99,
+          "per_user_decode_tps_avg": 24.38,
+          "aggregate_system_tps": 79.37,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 8,
+          "status": "ok",
+          "ttft_p50_ms": 3803.78,
+          "ttft_p95_ms": 4135.18,
+          "per_user_decode_tps_avg": 22.21,
+          "aggregate_system_tps": 129.56,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 16,
+          "status": "ok",
+          "ttft_p50_ms": 3138.64,
+          "ttft_p95_ms": 8315.04,
+          "per_user_decode_tps_avg": 16.79,
+          "aggregate_system_tps": 189.47,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 8192,
+          "batch_size": 32,
+          "status": "ok",
+          "ttft_p50_ms": 1345.95,
+          "ttft_p95_ms": 15327.9,
+          "per_user_decode_tps_avg": 10.73,
+          "aggregate_system_tps": 243.91,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 1,
+          "status": "ok",
+          "ttft_p50_ms": 4398.72,
+          "ttft_p95_ms": 4398.72,
+          "per_user_decode_tps_avg": 25.17,
+          "aggregate_system_tps": 13.5,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 2,
+          "status": "ok",
+          "ttft_p50_ms": 4411.47,
+          "ttft_p95_ms": 4411.68,
+          "per_user_decode_tps_avg": 24.91,
+          "aggregate_system_tps": 26.92,
+          "peak_vram_mb": 86147
+        },
+        {
+          "prompt_tokens_target": 32768,
+          "batch_size": 4,
+          "status": "ok",
+          "ttft_p50_ms": 8782.87,
+          "ttft_p95_ms": 8783.38,
+          "per_user_decode_tps_avg": 22.05,
+          "aggregate_system_tps": 36.66,
+          "peak_vram_mb": 86147
+        }
+      ],
+      "reasoning_sweep": [
+        {
+          "effort": "low",
+          "ttft_ms": 46.21,
+          "decode_tps": 25.19,
+          "completion_tokens": 1024,
+          "reasoning_chars": 0
+        },
+        {
+          "effort": "medium",
+          "ttft_ms": 56.55,
+          "decode_tps": 25.18,
+          "completion_tokens": 1024,
+          "reasoning_chars": 0
+        },
+        {
+          "effort": "high",
+          "ttft_ms": 56.48,
+          "decode_tps": 25.18,
+          "completion_tokens": 1024,
+          "reasoning_chars": 0
+        },
+        {
+          "effort": "xhigh",
+          "ttft_ms": 56.54,
+          "decode_tps": 25.18,
+          "completion_tokens": 1024,
+          "reasoning_chars": 0
+        }
+      ]
+    }
+  ],
+  "deepseek_harness": {
+    "status": "live",
+    "tunnel_rtt_ms": 187.56,
+    "overhead_ms": 133.85,
+    "tasks": [
+      {
+        "id": "file_inspection",
+        "name": "File Inspection Tool Call (low)",
+        "category": "tool-calling",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 2008.19,
+        "turns": 1,
+        "summary": "read_file({'path': 'src/telemetry/stream.ts', 'start_line': 40, 'end_line': 120})",
+        "error": null
+      },
+      {
+        "id": "json_schema_tool",
+        "name": "Structured JSON Schema Tool Call (low)",
+        "category": "structured-output",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 2335.02,
+        "turns": 1,
+        "summary": "record_benchmark({'engine': 'llama.cpp', 'quant': 'Q4_K_M', 'batch_size': 8, 'aggregate_tps': 312.4, 'ttft_p50_ms': 184.5})",
+        "error": null
+      },
+      {
+        "id": "ts_bugfix_verify",
+        "name": "Multi-step TypeScript Bugfix + Verification (low)",
+        "category": "agentic-coding",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 2619.45,
+        "turns": 1,
+        "summary": "called tools: ['apply_patch', 'run_tests']",
+        "error": null
+      },
+      {
+        "id": "error_recovery_retry",
+        "name": "Error-Recovery Retry Tool Call (low)",
+        "category": "recovery",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 2637.77,
+        "turns": 1,
+        "summary": "retried with batch_size=16",
+        "error": null
+      },
+      {
+        "id": "multimodal_vision",
+        "name": "Multimodal Chart Reasoning (ViT-G/14) (low)",
+        "category": "vision",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 2442.71,
+        "turns": 1,
+        "summary": "extracted NVFP4=495 and Q8_0=240",
+        "error": null
+      },
+      {
+        "id": "file_inspection",
+        "name": "File Inspection Tool Call (medium)",
+        "category": "tool-calling",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 2037.2,
+        "turns": 1,
+        "summary": "read_file({'path': 'src/telemetry/stream.ts', 'start_line': 40, 'end_line': 120})",
+        "error": null
+      },
+      {
+        "id": "json_schema_tool",
+        "name": "Structured JSON Schema Tool Call (medium)",
+        "category": "structured-output",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 3508.0,
+        "turns": 1,
+        "summary": "record_benchmark({'engine': 'llama.cpp', 'quant': 'Q4_K_M', 'batch_size': 8, 'aggregate_tps': 312.4, 'ttft_p50_ms': 184.5})",
+        "error": null
+      },
+      {
+        "id": "ts_bugfix_verify",
+        "name": "Multi-step TypeScript Bugfix + Verification (medium)",
+        "category": "agentic-coding",
+        "status": "failed",
+        "passed": false,
+        "latency_ms": 2337.78,
+        "turns": 1,
+        "summary": "patched but skipped run_tests (called: ['apply_patch'])",
+        "error": null
+      },
+      {
+        "id": "error_recovery_retry",
+        "name": "Error-Recovery Retry Tool Call (medium)",
+        "category": "recovery",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 3454.77,
+        "turns": 1,
+        "summary": "retried with batch_size=16",
+        "error": null
+      },
+      {
+        "id": "multimodal_vision",
+        "name": "Multimodal Chart Reasoning (ViT-G/14) (medium)",
+        "category": "vision",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 4198.17,
+        "turns": 1,
+        "summary": "extracted NVFP4=495 and Q8_0=240",
+        "error": null
+      },
+      {
+        "id": "file_inspection",
+        "name": "File Inspection Tool Call (high)",
+        "category": "tool-calling",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 2182.34,
+        "turns": 1,
+        "summary": "read_file({'path': 'src/telemetry/stream.ts', 'start_line': 40, 'end_line': 120})",
+        "error": null
+      },
+      {
+        "id": "json_schema_tool",
+        "name": "Structured JSON Schema Tool Call (high)",
+        "category": "structured-output",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 3659.59,
+        "turns": 1,
+        "summary": "record_benchmark({'engine': 'llama.cpp', 'quant': 'Q4_K_M', 'batch_size': 8, 'aggregate_tps': 312.4, 'ttft_p50_ms': 184.5})",
+        "error": null
+      },
+      {
+        "id": "ts_bugfix_verify",
+        "name": "Multi-step TypeScript Bugfix + Verification (high)",
+        "category": "agentic-coding",
+        "status": "failed",
+        "passed": false,
+        "latency_ms": 7346.52,
+        "turns": 1,
+        "summary": "patched but skipped run_tests (called: ['apply_patch'])",
+        "error": null
+      },
+      {
+        "id": "error_recovery_retry",
+        "name": "Error-Recovery Retry Tool Call (high)",
+        "category": "recovery",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 9196.04,
+        "turns": 1,
+        "summary": "retried with batch_size=16",
+        "error": null
+      },
+      {
+        "id": "multimodal_vision",
+        "name": "Multimodal Chart Reasoning (ViT-G/14) (high)",
+        "category": "vision",
+        "status": "passed",
+        "passed": true,
+        "latency_ms": 6397.47,
+        "turns": 1,
+        "summary": "extracted NVFP4=495 and Q8_0=240",
+        "error": null
+      }
+    ]
+  }
+}

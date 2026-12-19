@@ -1,0 +1,15 @@
+{
+  "name": "muse-glimmer-1.5-benchmark",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Colab G4 (96GB) benchmark suite, DeepSeek Harness evaluation, interactive telemetry dashboard, and live playground for Muse Glimmer 1.5 30B.",
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "build:web": "pnpm --filter web build",
+    "preview:web": "pnpm --filter web preview",
+    "typecheck:web": "pnpm --filter web typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

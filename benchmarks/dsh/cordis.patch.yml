@@ -1,0 +1,38 @@
+# DeepSeek Harness (dsh) Cordis patch for Muse Glimmer 1.5 30B via Cloudflare-tunneled llama.cpp
+# Usage:
+#   export MUSE_API_KEY="local-llama-cpp"
+#   pnpm --allow-build=@deepseek-ai/dsh-subprocess-local --allow-build=koffi \
+#     --allow-build=node-pty --allow-build=protobufjs \
+#     dlx @deepseek-ai/dsh --profile web --patch benchmarks/dsh/cordis.patch.yml
+#
+# Or run a single headless task:
+#   MUSE_API_KEY="local-llama-cpp" pnpm --allow-build=@deepseek-ai/dsh-subprocess-local \
+#     --allow-build=koffi --allow-build=node-pty --allow-build=protobufjs \
+#     dlx @deepseek-ai/dsh --profile headless --patch benchmarks/dsh/cordis.patch.yml "Your prompt"
+#
+# Replace baseURL below with your active Cloudflare Quick Tunnel URL + /v1
+
+- id: llm-pi-ai
+  name: '@deepseek-ai/dsh-llm-pi-ai'
+  config:
+    providers:
+      muse-glimmer-colab:
+        displayName: Muse Glimmer 1.5 30B (Colab G4 llama.cpp)
+        apiKeyEnv: MUSE_API_KEY
+        api: openai-completions
+        baseURL: https://allocated-hero-preventing-hrs.trycloudflare.com/v1
+        models:
+          - id: muse-glimmer-1.5-30b
+            name: Muse Glimmer 1.5 30B (INT4-Q4_K + mmproj)
+            contextWindow: 131072
+            reasoningEfforts:
+              low: low
+              medium: medium
+              high: high
+              xhigh: xhigh
+
+- id: agent-default-model
+  name: '@deepseek-ai/dsh-agent-default-model'
+  config:
+    provider: muse-glimmer-colab
+    model: muse-glimmer-1.5-30b
